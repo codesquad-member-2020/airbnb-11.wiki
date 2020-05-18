@@ -1,1 +1,1 @@
-Welcome to the airbnb-11 wiki!
+야구게임 서비스 11팀 Rule
