@@ -1,4 +1,4 @@
-# Issue 관리 컨벤션
+# Issue 컨벤션
 
 ## 1. Issue 생성 컨벤션
 ![image](https://user-images.githubusercontent.com/58318174/80937911-ea9d7f80-8e11-11ea-9254-2ac03434c7ee.png)
@@ -18,24 +18,23 @@
 ![image](https://user-images.githubusercontent.com/58318174/80937421-fbe58c80-8e0f-11ea-8ebd-c9c275f55bcc.png)
 
 ### ④ Project 설정 
-- 야구게임 서비스 선택  
-![image](https://user-images.githubusercontent.com/58318174/80937516-6a2a4f00-8e10-11ea-806f-44a0df6e34a7.png)
+- 해당 프로젝트인 '숙서예약 서비스' 를 선택  
+![image](https://user-images.githubusercontent.com/58318174/82175681-7e417680-990f-11ea-9330-cd67ad19ba34.png)
+
 
 ### ⑤ Milestone 설정
-- 이슈가 해당되는 주차 (1주차: Phase 1, 2주차: Phase 2) 를 선택.  
-![image](https://user-images.githubusercontent.com/58318174/80937689-30a61380-8e11-11ea-9a2e-0779660b73f9.png)
+- 이슈가 해당되는 주차 (1주차: Phase 1, 2주차: Phase 2, 3주차: Phase 3) 를 선택.  
+![image](https://user-images.githubusercontent.com/58318174/82175774-d0829780-990f-11ea-98e9-8f37213b0ca5.png)
 
-## 2. Issue 생성 직후
-- Column 을 To do 로 설정  
-![image](https://user-images.githubusercontent.com/58318174/80938029-7a432e00-8e12-11ea-96e2-b8bda659f29f.png)
+※ 이슈 생성 직후에는 Template 기능에 의해서 Triage 가 자동으로 'To Do' 로 변경되도록 설정되어 있음.
 
-## 3. Issue 상태 변경 (To Do -> In Progress) 컨벤션
+## 3. Issue 진행 상황 변경 (To Do -> In Progress)
 - 개발 진행이 시작되었으면 Project 의 column 을 `In Progress` 로 변경  
-![image](https://user-images.githubusercontent.com/58318174/80938156-05242880-8e13-11ea-836c-28ec55134819.png)
+![image](https://user-images.githubusercontent.com/58318174/82175937-4555d180-9910-11ea-8d24-3bfb017a3262.png)
 - 이슈 제목이나 내용 수정이 발생하면 자유롭게 내용 수정
 
 
-## 4. Issue 처리 완료 (In Progress -> To Do) 컨벤션
-- 개발이 완료 되었으면 `{Class}-Done` 을 선택 후 Close 처리  
-![image](https://user-images.githubusercontent.com/58318174/80938216-4288b600-8e13-11ea-859b-6f1f3b7d75cd.png)
-- commit 메시지에서 Close 를 활용하여 닫히게 해도 OK
+## 4. Issue 처리 완료 (In Progress -> Done)
+- Project 가 설정 된 Issue 를 Close 처리 하면 Triage 가 Done 으로 변경되도록 설정되어 있음.  
+![image](https://user-images.githubusercontent.com/58318174/82176016-7b935100-9910-11ea-8466-973235a892ff.png)
+- commit 메시지에서 Close 를 활용하여 이슈를 Close 위에서 설명한 자동변경 기능으로 인해 Done 으로 변경됨.
