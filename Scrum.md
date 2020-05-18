@@ -1,4 +1,5 @@
 # Scrum
+![image](https://user-images.githubusercontent.com/58318174/82176905-05dcb480-9913-11ea-9102-9f41008ddf45.png)
 
 # 데일리 스크럼
 * 데일리 스크럼 시간 : 오전 11시
@@ -8,7 +9,7 @@
   3. 개인 컨디션 상태
 
 ---
-# 일일 스크럼 기록
+# 일일 스크럼 기록 (https://hackmd.io/J8mJj762REys_Ob4JsMK5A)
 ## 1주차
 
 <details markdown="1">
