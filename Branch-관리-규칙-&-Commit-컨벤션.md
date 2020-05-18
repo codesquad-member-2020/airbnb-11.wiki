@@ -30,14 +30,14 @@
     Footer
 ```
 ```
-    [FE] Feat : index page 구현
+    [FE #1] Feat : index page 구현
     
     - 자유롭게 작성
     ex) index.java : returnIndex()
         - return 값으로 /resource/index.html 전달
-    
-    associated with #1
 ```
+- ※ Hotfix 와 같은 경우 제목에서 `#이슈넘버` 를 제외 할 수 있다.
+
 
 # 브랜치 관리규칙
 
