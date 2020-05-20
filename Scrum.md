@@ -67,13 +67,27 @@
 
 ### Dion
 - 어제 한 일
+    - Infra 구성
+    - Github Actions CI 구성
+    - DB ERD 작성
 - 오늘 할 일
+    - DB Schema Han하고 얘기하기
+    - DB DDL 쿼리 작성
+    - Github Actions CD 방법 구상하기
 - 컨디션
+    - 날씨가 좋네요... 코딩하기 싫다...
 
 ### Han
 - 어제 한 일
+    - ec2, rds 생성
+    - EERD 구성
+    - Github Action 구성
 - 오늘 할 일
+    - 프로젝트 생성
+    - DB schema 확립
+    - 1 phase 범위 설정
 - 컨디션
+    - 빨리 자야함을 느낀다..
 
 ### Lime
 - 어제 한 일
@@ -82,7 +96,10 @@
 
 ### Zello
 - 어제 한 일
+    - 개발환경 (Webpack 사용) 설정
+    - Redux 강의 듣기
 - 오늘 할 일
+    - 요구사항 분석 및 이슈 등록
 - 컨디션
 
 </details>
