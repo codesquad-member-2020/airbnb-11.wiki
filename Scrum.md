@@ -163,23 +163,46 @@
 
 ### Dion
 - 어제 한 일
+    - Zello랑 메인페이지 관련해서 얘기하기
+    - Mock API 만들기 (Search API) 이 API에 관련된 객체들 생성하기
+    - C3 Model 의논하기
+    - GitHub Actions 예제 프로젝트에 적용...(실패)
+    - 이전 프로젝트에서 에러 응답 객체 가져오기
 - 오늘 할 일
+    - API 응답객체 같이 만들어보기
+    - Entity 클래스 작성하기 room
+    - Mock API 추가로 만들기
+    - Mock Data를 DB에 넣기(1개 정도 틀만 만들기)
+    - Search API 구현하기(검색 조건은 아직 안 됨)
 - 컨디션
+    - 푹 잤습니다! 좋아요!!
 
 ### Han
 - 어제 한 일
+    - 메인 페이지 구성을 위한 API Zello와 이야기해보기
+    - dev 브랜치 배포 스크립트 작성
+    - Mock API 만들기
 - 오늘 할 일
+    - dev deploy 적용
+    - error API RESULT 객체 생성
+    - review entity 만들기
+    - Mock Data DB 10개 넣기
+    - Search API 확인해보기
 - 컨디션
-
-### Lime
-- 어제 한 일
-- 오늘 할 일
-- 컨디션
+    - 주말 부터 운동해야겠다.
 
 ### Zello
 - 어제 한 일
+    - Dion, Han 과 기획서 분석 및 API 협의
+    - 컴포넌트 설계 및 분류
+    - Jest 공부
+
 - 오늘 할 일
+    - 컴포넌트 다이어그램 작성
+    - 시퀀스 다이어그램 작성
+
 - 컨디션
+    - 이번주중에서 제일 좋습니다.
 
 </details>
 
