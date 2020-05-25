@@ -213,23 +213,39 @@
 
 ### Dion
 - 어제 한 일
+    - Github Actions 도전하다가 실패(프로젝트 구조가 테스트환경이랑 달라서...)
+    - Phase2 어떤거 할지 생각해보기
 - 오늘 할 일
+    - 많은데 못할 것 같습니다...
+    - Phase2 Issue 처리해보기
+    - Github Actions 도오오전
+    - Review 요청 보내기
 - 컨디션
+    - 너무 좋아요!!
 
 ### Han
 - 어제 한 일
+    - pull request 확인
+    - Phase2 에 해당하는 이슈등록
 - 오늘 할 일
+    - 기능에 따른 모델 고민해보기
+    - 호눅스 수업
+    - spring actuator
+    - 검색조건 하나 맡아서 작성 후 pull request 보내기
 - 컨디션
-
-### Lime
-- 어제 한 일
-- 오늘 할 일
-- 컨디션
+    - 잠을 잘 잤다!
 
 ### Zello
 - 어제 한 일
+    - 개발환경 재설정
+    - Phase 1 관련 이슈 close 처리
+
 - 오늘 할 일
+    - Mock API 확인
+    - 메인 페이지, 검색 페이지 개발 시작
+
 - 컨디션
+    - 좋습니다!
 
 </details>
 
