@@ -254,23 +254,43 @@
 
 ### Dion
 - 어제 한 일
+    - Github Actions Han이랑 고치기(Han 대단해요!!)
+    - dev-be와 dev 병합 충돌 해결해서 PR 보내기
+    - Review 요청 보내기
 - 오늘 할 일
+    - Github OAuth 관련해서 얘기하기
+    - 검색조건 마무리하기
+    - Spring actuator Han이 알려주신거 공부하기
+    - DB에 위도 경도 컬럼 추가하기
 - 컨디션
+    - 일찍 잠을 자서 좋은 것 같아요!
 
 ### Han
 - 어제 한 일
+    - Github Actions 
+    - 수업 들었음.
 - 오늘 할 일
+    - 호눅스 수업 정리한번
+    - 검색 기능(사람수) 개발
+    - Review 데이터 넣고, 불러오는 것 까지 하기
+    - swagger 설정
+    - optional : excel file data table에 맞게 수정하기 (1000개)
 - 컨디션
-
-### Lime
-- 어제 한 일
-- 오늘 할 일
-- 컨디션
+    - 많이 잠을 자서 상쾌하네요!
 
 ### Zello
 - 어제 한 일
+    - 스켈레톤 코드 작성 완료
+    - 메인화면 개발 시작
+    - Middleware 공부
+
 - 오늘 할 일
+    - 수업 듣기
+    - 메인화면 개발 완료
+    - 검색결과 화면 개발 시작
+
 - 컨디션
+    - 좋습니다!
 
 </details>
 
