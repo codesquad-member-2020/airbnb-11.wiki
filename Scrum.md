@@ -299,23 +299,40 @@
 
 ### Dion
 - 어제 한 일
+    - Spring Boot Actuator 정리하기
+    - Github OAuth 관련해서 얘기하기
+    - 위도 경도를 Spatial Data Type으로 저장하기
+    - 리뷰 내용 정리
 - 오늘 할 일
+    - 리뷰내용 의논해서 Phase2 일감 나누기
+    - DB Table 변경
+    - 가격 검색기능 추가
+    - 기간 검색기능을 추가할 생각입니다.
 - 컨디션
+    - 아침에 낮잠도 좀 자고, 에너지드링크도 먹었더니 괜찮아졌어요.
+    - 어제 좀 무리를 했는데 한게없네요...
 
 ### Han
 - 어제 한 일
+    - swagger 설정
+    - 인원 검색 기능 구현
 - 오늘 할 일
+    - review 구현
+    - oauth 구현
 - 컨디션
-
-### Lime
-- 어제 한 일
-- 오늘 할 일
-- 컨디션
+    - 잠을 많이 잤지만 왜 인지 모르게 목이 칼칼합니다~
 
 ### Zello
 - 어제 한 일
+    - 수업
+    - 개발환경 재 설정 (polyfill 추가, router default path 설정)
+    - react-dates (React library) 파악
+
 - 오늘 할 일
+    - 메인화면 개발 완료
+
 - 컨디션
+    - 좋습니다!
 
 </details>
 
