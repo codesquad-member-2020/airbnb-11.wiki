@@ -387,18 +387,29 @@
 
 ### Dion
 - 어제 한 일
+    - 통화 변환 유틸 PR 보내기
+    - Han OAuth Code Review
+    - Reservation Mock Data 추가
+    - 방 검색 API 구현 후 PR 보내기
 - 오늘 할 일
+    - PR 리뷰 내용 있으면 수정
+    - 예약 등록 API 구현
 - 컨디션
+    - 어제 많이 늦게 자서 좀 피곤하네요.
+    - 약속이 있어서 많이는 못할 것 같아요!
 
 ### Han
 - 어제 한 일
+    - oauth 리팩토링
+    - oauth 개발환경별 설정 추가
+    - 2시 호눅스 수업
 - 오늘 할 일
+    - review mock data
+    - oauth 추가 수정
+    - Room 에 Review List 나오도록
+    - 상세화면 table alter
 - 컨디션
-
-### Lime
-- 어제 한 일
-- 오늘 할 일
-- 컨디션
+    - 날씨가 좋네요!! 
 
 ### Zello
 - 어제 한 일
