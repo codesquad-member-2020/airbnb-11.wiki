@@ -447,26 +447,98 @@
 
 <details markdown="1">
 <summary>20.06.02 일일 스크럼</summary>
+### Zello
+- 어제 한 일
+    - 검색결과 화면 개발 완료
+    - 중첩라우팅 적용
+
+- 오늘 할 일
+    - 예약 모달 페이지
+    - 데모 영상 만들기
+
+- 컨디션
+
+</details>
+
+## 3주차
+
+<details markdown="1">
+<summary>20.06.01 일일 스크럼</summary>
 
 ### Dion
 - 어제 한 일
+    - 페이징
+    - Super Host 표시
 - 오늘 할 일
+    - 2주차 Review
+    - Phase3에 해야할 일 의논하기
+    - 2주차에 못했던 내용 보완하기
+    - 개인공부
 - 컨디션
+    - 좋아요! 살짝 피곤하긴 하네요.
 
 ### Han
 - 어제 한 일
+    - review rating
 - 오늘 할 일
+    - room에 상세정보 추가
+    - swagger 정보 추가
+    - wiki 정리
 - 컨디션
-
-### Lime
-- 어제 한 일
-- 오늘 할 일
-- 컨디션
+    - 날씨가 너무 좋네요. 시간될 때 한번 걸어봐야겠어요!
 
 ### Zello
 - 어제 한 일
+    - 코드 리뷰 요청
+
 - 오늘 할 일
+    - dotenv 적용 (production 모드와 development 구분을 위한)
+    - fetch 요청을 통한 Service API 연동
+
 - 컨디션
+    - 좋습니다!
+
+</details>
+
+<details markdown="1">
+<summary>20.06.02 일일 스크럼</summary>
+
+### Dion
+- 어제 한 일
+    - Han 코드리뷰 후 Merge, CI 문제 해결 삽질하기
+    - Phase3에 할 일 정리만...
+    - 위도 경도 API 구현
+- 오늘 할 일
+    - 2주차 Review 보내기
+    - 위도 경도 API Merge 된 후 dev에 배포
+    - CI/CD 개선 및 FE CI/CD 구현
+    - MySQL 공간 데이터 공부하기
+- 컨디션
+    - 8시간 수면을 채웠네요. 오늘도 기분이 좋습니다!
+
+### Han
+- 어제 한 일
+    - 수업 듣기
+- 오늘 할 일
+    - 상세 API 구현
+    - room-review 테스트 수정
+    - swagger 정리
+- 컨디션
+    - 잠을 잘 자서 괜찮습니다~
+
+### Zello
+- 어제 한 일
+    - dotenv 적용
+    - 개발환경 재 설정
+    - Mock API 확인
+
+- 오늘 할 일
+    - Mock API 및 Service API 연동
+    - 요금 필터 컴포넌트 개발
+    - 하드코딩 되어있던 부분 수정
+
+- 컨디션
+    - 조금 피곤합니다!
 
 </details>
 
