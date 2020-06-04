@@ -1,15 +1,4 @@
-# Scrum
-![image](https://user-images.githubusercontent.com/58318174/82176905-05dcb480-9913-11ea-9102-9f41008ddf45.png)
-
-# 데일리 스크럼
-* 데일리 스크럼 시간 : 오전 11시
-* 스크럼 Agenda
-  1. 전날 진행한 부분에 대한 공유 및 회고
-  2. 현재 진행 상황 및 오늘 할 일을 이야기
-  3. 개인 컨디션 상태
-
----
-# 일일 스크럼 기록 (https://hackmd.io/J8mJj762REys_Ob4JsMK5A)
+# 숙소예약 서비스 11팀
 ## 1주차
 
 <details markdown="1">
@@ -102,6 +91,8 @@
 
 - 오늘 할 일
     - 요구사항 분석 및 이슈 등록
+    - Context API
+    - useReducer
 
 - 컨디션
 
@@ -169,8 +160,8 @@
     - GitHub Actions 예제 프로젝트에 적용...(실패)
     - 이전 프로젝트에서 에러 응답 객체 가져오기
 - 오늘 할 일
-    - API 응답객체 같이 만들어보기
-    - Entity 클래스 작성하기 room
+    - API 응답객체 확인
+    - Room Entity 클래스 작성하기
     - Mock API 추가로 만들기
     - Mock Data를 DB에 넣기(1개 정도 틀만 만들기)
     - Search API 구현하기(검색 조건은 아직 안 됨)
@@ -413,42 +404,6 @@
 
 ### Zello
 - 어제 한 일
-- 오늘 할 일
-- 컨디션
-
-</details>
-
-## 3주차
-
-<details markdown="1">
-<summary>20.06.01 일일 스크럼</summary>
-
-### Dion
-- 어제 한 일
-- 오늘 할 일
-- 컨디션
-
-### Han
-- 어제 한 일
-- 오늘 할 일
-- 컨디션
-
-### Lime
-- 어제 한 일
-- 오늘 할 일
-- 컨디션
-
-### Zello
-- 어제 한 일
-- 오늘 할 일
-- 컨디션
-
-</details>
-
-<details markdown="1">
-<summary>20.06.02 일일 스크럼</summary>
-### Zello
-- 어제 한 일
     - 검색결과 화면 개발 완료
     - 중첩라우팅 적용
 
@@ -547,23 +502,45 @@
 
 ### Dion
 - 어제 한 일
+    - 상세화면 API 개발(충돌나는 부분도 해결)
+    - 예약관련 API 개발(예약 조회, 예약 취소)
+    - 2주차 Code Review 요청 보내기
+    - 운동하기
 - 오늘 할 일
+    - MySQL 공간 데이터 검색 및 공부
+    - MySQL 공간 데이터 근처 검색기능 추가
+    - CI/CD 개선 및 FE CI/CD 구현
+    - Bcrypt 의존성 추가 및 암호화 적용
 - 컨디션
+    - 학원에 안나가니까 더 좋은 느낌인 것 같네요..!
 
 ### Han
 - 어제 한 일
+    - Review table 삭제에 따른 리팩토링
+    - 운동
 - 오늘 할 일
+    - Interceptor 흐름 구성하기
+    - 젤로와 API 통신 해보기
+    - mysql 공간데이터 공부해보기
+    - elastic search docker tutorial 공부하기
+    - Nginx Cors 정리
+    - Mock Data 추가
 - 컨디션
-
-### Lime
-- 어제 한 일
-- 오늘 할 일
-- 컨디션
+    - 날씨가 따뜻해서 기분이 좋습니다.
+    - 중간에 한번 나가서 걷고 싶네요!
 
 ### Zello
 - 어제 한 일
+    - rheostat (요금 단위조절 library) api 사용방법 파악
+    - leaflet (지도 library) 적용
+    - Service API 적용 테스트 (search)
+    
 - 오늘 할 일
+    - OAuth 테스트
+    - 예약관련 문의
+
 - 컨디션
+    - 보통입니다!
 
 </details>
 
@@ -572,23 +549,35 @@
 
 ### Dion
 - 어제 한 일
+    - MySQL 공간 데이터 검색 및 공부
+    - MySQL 공간 데이터 근처 검색기능 추가
+    - CI/CD 개선 및 FE CI/CD 구현
 - 오늘 할 일
+    - Bcrypt 의존성 추가 및 암호화 적용
+    - Admin Tool 제작
+    - 요금 전체 정보 반환하도록 수정
+    - 테스트 코드 작성
+    - Elastic Search 공부
 - 컨디션
+    - 해야할 일이 아직도 많이 남았네요.
 
 ### Han
 - 어제 한 일
 - 오늘 할 일
 - 컨디션
 
-### Lime
-- 어제 한 일
-- 오늘 할 일
-- 컨디션
-
 ### Zello
 - 어제 한 일
+    - OAuth 테스트
+    - 지도 on/off 기능 추가
+
 - 오늘 할 일
+    - search 옵션 적용
+    - page indicator 개발
+    - 예약 화면 개발
+
 - 컨디션
+    - 아주 좋습니다! 할게 많네요
 
 </details>
 
@@ -601,11 +590,6 @@
 - 컨디션
 
 ### Han
-- 어제 한 일
-- 오늘 할 일
-- 컨디션
-
-### Lime
 - 어제 한 일
 - 오늘 할 일
 - 컨디션
